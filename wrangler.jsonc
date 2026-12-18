@@ -1,0 +1,11 @@
+{
+  "name": "lg-anonymous-bot",
+  "main": "worker.js",
+  "compatibility_date": "2025-01-01",
+  "kv_namespaces": [
+    {
+      "binding": "BOT_KV",
+      "id": "54e4fc027d94409ba3df6f9500353517"
+    }
+  ]
+}
