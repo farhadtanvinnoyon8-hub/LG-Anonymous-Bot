@@ -1300,4 +1300,3 @@ async function removeRecentPost(env, key) {
     recent.filter((k) => k !== key)
   );
 }
-```
